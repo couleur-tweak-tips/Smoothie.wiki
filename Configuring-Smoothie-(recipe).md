@@ -3,17 +3,16 @@
 - amount - amount of motion blur (0 = no blur, 1 = fully blend every frame together, 1+ = more blur/ghosting)
 - output fps - the framerate the video will get blended down to (60FPS most of the time)
 ### interpolation
-- interpolate - whether or not the input video file will be interpolated to a higher fps
-- interpolated fps - fps that the input file will be interpolated to (before blending)
+- enabled - whether or not the input video file will be interpolated to a higher fps
+- fps - fps that the input file will be interpolated to (before blending)
 - speed - default is 'medium' - how much accuracy you wish to sacrifice for a higher interpolating speed, works like a charm if your input clips are already 240+FPS (options: medium, fast, faster, fastest)
 - tuning - default is 'weak' (options: film, animation, weak, smooth)
 - algorithm - default is 23 (options: 2,13,23)
   [Interpolation settings are explained further here](https://www.spirton.com/uploads/InterFrame/InterFrame2.html)
 
 ### timescale
-- input timescale - timescale of the input video file (will be sped up/slowed down accordingly)
-- output timescale - timescale of the output video file
-- adjust timescaled audio pitch - will pitch shift audio when sped up/slowed down
+- input - timescale of the input video file (will be sped up/slowed down accordingly)
+- output - timescale of the output video file
 
 ### rendering
 - gpu - enables gpu accelerated rendering (likely slower)
