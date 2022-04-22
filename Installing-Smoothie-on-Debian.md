@@ -1,6 +1,6 @@
-# Smoothie on Debian <sub>by [Aetopia](https://github.com/Aetopia)</sub>
+> by [Aetopia](https://github.com/Aetopia)</sub>
 
-#### Help
+### Help
 If you need any help or have issues, make an issue or join Couleur Tweak Tips: https://discord.gg/ctt
 
 ## Getting Started
@@ -77,6 +77,12 @@ Example Usage: `python3.9 ./smoothie.py -i video.mp4`
 
 Edit the config file present in `/settings/recipe.ini`.
 
+## (Recommended) **Add the `sm` alias to your `~/.shrc` (also works for `.zshrc`)**
+
+```sh
+cat ~/.bashrc | grep "alias sm=" || echo "alias sm='python /DIRECTORY/TO/Smoothie/smoothie.py'" >> ~/.bashrc
+```
+
 ## Troubleshooting
 1. VS-Frameblender not being imported/detected by Vapoursynth.      
     > I actually encountered this issue when setting up Smoothie on a WSL instance initally.   
@@ -87,5 +93,4 @@ Edit the config file present in `/settings/recipe.ini`.
     clang++ main.cpp -shared -std=c++17 -I vapoursynth -o foo.so -fPIC`
     ```
     3. Copy `foo.so` to the vapoursynth plugins directory.
-
 
