@@ -1,0 +1,5 @@
+### Limiting smearing
+Using blur on 60fps footage results in clean motion blur, but occasionally leaves some smearing artifacts. To remove these artifacts, higher framerate source footage can be used. Recording with software such as OBS at framerates like 120/180fps will result in a greatly reduced amount of artifacting and much better looking interpolated frames.
+
+### Preventing unsmooth output
+If your footage contains duplicate frames (e.g instable FPS in-game and/or encoding lag) then occasionally blurred frames will look out of place, making the video seem unsmooth at points. The 'deduplicate' option can automatically fill in some duplicated frames with interpolated frames to prevent this from happening. This will only affect micro stutters, don't expect this to magically recover your clips, but will smoothen up if you had a little bit of encoding lag on OBS (e.g at ~0.5%) while recording.
