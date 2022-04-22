@@ -90,7 +90,7 @@ cat ~/.bashrc | grep "alias sm=" || echo "alias sm='python /DIRECTORY/TO/Smoothi
     1. Install `clang` | `sudo apt install clang`
     2. Then in the cloned repository of vs-frameblender run: 
     ```
-    clang++ main.cpp -shared -std=c++17 -I vapoursynth -o foo.so -fPIC`
+    clang++ main.cpp -shared -std=c++17 -I vapoursynth -o foo.so -fPIC
     ```
     3. Copy `foo.so` to the vapoursynth plugins directory.
 
