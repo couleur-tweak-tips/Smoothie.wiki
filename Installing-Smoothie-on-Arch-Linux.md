@@ -1,3 +1,6 @@
+### Help
+If you need any help or have issues, make an issue or join Couleur Tweak Tips: https://discord.gg/ctt
+
 ## **Install the following packages from the AUR using `yay`**
 ```sh
 yay -S vapoursynth vapoursynth-plugin-svpflow1 vapoursynth-plugin-svpflow2-bin vapoursynth-plugin-havsfunc
