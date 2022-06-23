@@ -56,7 +56,7 @@ Create a new directory with the name of `plugins` in the Smoothie folder.
 Then unzip `svpflow-4.3.0.168.zip` and dump the .so files present in `lib-linux` into the plugins directory, you just made.    
 In the `plugins` directory run: 
 ```
-curl https://github.com/couleurm/vs-frameblender/releases/download/1.2/vs-frameblender-1.2.so -o vs-frameblender-1.2.so
+curl -L https://github.com/couleurm/vs-frameblender/releases/download/1.2/vs-frameblender-1.2.so -o vs-frameblender-1.2.so
 ```
 
 ### Setting up Vapoursynth's conf file       
