@@ -2,6 +2,8 @@ The recipe has a bunch of settings to tune for Smoothie to behave and produce th
 
 Recipe keys like `enabled` support a bunch of boolean (true/false) ways, you can use `y`, `yes`, `true`, `1` if you wanna enable stuff, or `n`, `no`, `false`, `0`. I personally love typing in y/n instead of true/false
 
+You can open it by typing `rc` in the Run window (Windows button+R) or via the `sm -recipe` command, you can also find `recipe.yaml` in `/Smoothie/settings/`
+
 ### frame blending
 - enabled - whether or not the output video's frames will be blended into a lower but smoother video, this is exactly like AE/PP's frame blending, Vegas' smart resample or FFmpeg's temporal mix (tmix) but much faster
 - output fps - the framerate the video will get blended down to (60FPS most of the time)
