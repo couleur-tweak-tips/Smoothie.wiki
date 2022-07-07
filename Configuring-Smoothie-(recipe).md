@@ -18,7 +18,8 @@ frame interpolation makes frames in between your video's existing ones to increa
 - tuning - default is 'weak' (options: film, animation, weak, smooth)
 - algorithm - default is 23 (options: 2,13,23)
 - gpu - enables gpu accelerated rendering
-  [Interpolation settings are explained further here](https://www.spirton.com/uploads/InterFrame/InterFrame2.html)
+
+[Interpolation settings are explained further here](https://www.spirton.com/uploads/InterFrame/InterFrame2.html)
 
 ### flowblur
 literally rsmb
