@@ -1,6 +1,6 @@
 If you don't want to use my zipped pack of portable VapourSynth and Python, and all it's dependencies, here's some useful information for you to get started:
 
-## pip packages
+## 🐍 pip packages
 * [DearPyGui ](https://github.com/hoffstadt/DearPyGui) - to make a graphical user interface (UPDATE: unused)
 * [yaspin](https://github.com/pavdmyt/yaspin) - for the nice spinner to wait while it indexes your clips
 * [tkinter](https://docs.python.org/3/library/tkinter.html) for the file open dialog
@@ -8,7 +8,7 @@ If you don't want to use my zipped pack of portable VapourSynth and Python, and 
 * [pyyaml](https://pypi.org/project/PyYAML/) to parse and dump the YAML config
 * [PyTaskbar](https://github.com/somePythonProgrammer/PyTaskbar) - progress bar in taskbar
 
-## VapourSynth
+## 🍃VapourSynth
 You can get our modified versions in `/src/plugins/`, here's their original source
 scripts:
 * `adjust` - for basic color correction, haven't implemented it yet nor do I know it's author
