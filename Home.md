@@ -1,6 +1,6 @@
 # 🧋 Smoothie's Documentation
 
-Get help on our [Discord](https://dsc.gg/CTT)
+Get support on our [Discord](https://dsc.gg/CTT)
 ### 📚 Guides
 * [Using smoothie from the command line](https://github.com/couleur-tweak-tips/Smoothie/wiki/%F0%9F%8E%B9-Using-Smoothie-from-the-command-line)
 * [Bundling Smoothie yourself](https://github.com/couleur-tweak-tips/Smoothie/wiki/%F0%9F%93%A6-Bundling-Smoothie-yourself)
