@@ -15,7 +15,7 @@ cd Smoothie
 
 ## **Copy the python plugins to your Python environment**:
 ```sh
-sudo cp ./plugins/*.py /usr/lib/python3.10/site-packages/
+sudo cp ./src/plugins/*.py /usr/lib/python3.10/site-packages/
 ```
 
 ## **Download vs-frameblender to the VapourSynth libraries**
@@ -27,5 +27,5 @@ If you have issues with vs-frameblender try compiling it for yourself, learn how
 ## **Add the `sm` alias to your `~/.shrc` (also works for `.zshrc`)**
 
 ```sh
-cat ~/.bashrc | grep "alias sm=" || echo "alias sm='python /DIRECTORY/TO/Smoothie/smoothie.py'" >> ~/.bashrc
+cat ~/.bashrc | grep "alias sm=" || echo "alias sm='python /DIRECTORY/TO/Smoothie/src/main.py'" >> ~/.bashrc
 ```
