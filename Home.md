@@ -1,4 +1,6 @@
-# 🧋 Smoothie's Documentation
+# MOVED TO [CTT.CX/SMOOTHIE](https://ctt.cx/smoothie)
+
+## 🧋 Smoothie's Documentation
 
 Get support on our [Discord](https://dsc.gg/CTT)
 ### 📚 Guides
